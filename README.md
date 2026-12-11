@@ -135,7 +135,8 @@ Ce projet est indépendant et n'est ni affilié à Rockstar Games ni approuvé p
 
 ## 👌 Autres dépôts liés à ce projet
 
-https://github.com/oki2566025/GTA6-Official-RDNA1-RDNA2/tree/main?tab=readme-ov-file
-https://git.gtahub.st/oki25660/GTA6-Official-RDNA1-RDNA2/src/branch/main
+https://github.com/oki2566025/GTA6-Official-RDNA1-RDNA2/
+
+https://git.gtahub.st/oki25660/GTA6-Official-RDNA1-RDNA2/
 
 **Licence : GPL-3.0-or-later**.
