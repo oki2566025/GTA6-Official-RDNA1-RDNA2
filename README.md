@@ -42,6 +42,83 @@ Après téléchargement, extrayez l'archive ZIP et placez les fichiers dans le d
 
 - LARP-AMD : https://git.gtahub.st/github/iceboerg00--larp-amd
 
+## ⚙️ OPTIMISATIONS ET CONFIGURATION RECOMMANDÉES
+
+Pour obtenir de meilleures performances et stabiliser le jeu, voici les réglages recommandés.
+
+### 🎮 1. Paramètres graphiques du jeu
+
+Pour viser environ **20 FPS relativement constants**, avec une configuration similaire à celle de nos tests :
+
+- **Mode graphique :** Équilibré.
+- **Personnages :** Élevé au lieu d'Ultra.
+- **Textures :** Élevé au lieu d'Ultra.
+- **Tous les autres paramètres :** Ne rien modifier, conserver les réglages actuels.
+
+Ces réglages permettent de réduire la charge mémoire et graphique, notamment sur les configurations disposant de 8 Go de VRAM.
+
+### 🚀 2. Configuration avancée — `option-avancer.cmd`
+
+Le fichier `option-avancer.cmd` permet de régler des paramètres supplémentaires importants pour améliorer les performances.
+
+Une configuration optimisée est déjà incluse :
+
+1. Ouvrez `option-avancer.cmd`.
+2. Sur la première page du logiciel, descendez tout en bas.
+3. Cliquez sur **Importer**.
+4. Importez la configuration déjà fournie.
+5. Le logiciel redémarre automatiquement.
+6. Cliquez ensuite sur **Sauvegarder**.
+
+Cette configuration permet d'appliquer les réglages supplémentaires prévus pour améliorer les performances et la stabilité des FPS.
+
+### 🔥 3. Script optimisé — `play-rx5700-xt-optimized.cmd`
+
+Ce script est spécialement optimisé pour les PC disposant de ressources limitées, notamment :
+
+- Environ **16 Go de RAM**.
+- **8 Go de VRAM**.
+- Cartes graphiques AMD Radeon RX 5700 XT et configurations similaires.
+
+Il est conçu pour limiter la consommation des ressources et faciliter l'exécution du jeu sur les configurations modestes.
+
+Deux scripts sont disponibles :
+
+- `play-rx5700xt.cmd` : script de lancement standard.
+- `play-rx5700-xt-optimized.cmd` : script optimisé pour les configurations avec peu de RAM et de VRAM.
+
+### 📁 4. Indiquer l'emplacement du jeu dans les scripts
+
+**Important :** chaque script contient une ligne permettant de définir l'emplacement de l'exécutable du jeu.
+
+Exemple :
+
+```bat
+set "GAME=C:\Grand Theft Auto VI\game\game_scarlett_master.exe"
+```
+
+Vous devez remplacer ce chemin par celui correspondant à l'emplacement réel de votre installation de GTA 6.
+
+Le jeu peut être installé sur un autre disque dur ou dans un dossier différent. Il faut donc adapter ce chemin à votre configuration.
+
+Le script d'origine utilise également un chemin par défaut :
+
+```bat
+set "EXE=%~1"
+if not defined EXE set "EXE=C:\Grand Theft Auto VI\game\game_scarlett_master.exe"
+```
+
+Si votre jeu se trouve ailleurs, modifiez également ce chemin dans le script concerné.
+
+Une automatisation de la détection du jeu est prévue dans une prochaine mise à jour. Pour le moment, cette modification doit être effectuée manuellement.
+
+### ⌨️ 5. Raccourcis en jeu
+
+- **F10 :** accéder aux options de paramétrage.
+- **F9 :** accéder aux options de performances et aux réglages FPS.
+
+Ces raccourcis permettent d'accéder rapidement aux paramètres disponibles pendant le jeu.
+
 ## 👤 CRÉDITS
 
 **Projet communautaire — okigamer25**
