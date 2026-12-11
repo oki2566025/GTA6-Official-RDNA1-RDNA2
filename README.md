@@ -32,7 +32,9 @@ Les fichiers binaires et dépendances nécessaires au lancement du portage **LAR
 
 🚀 **Téléchargez l'archive, puis décompressez-la directement dans le dossier du projet, là où se trouvent les fichiers téléchargés.** Sans ces fichiers, le jeu ne pourra pas démarrer correctement.
 
-[![Télécharger les binaires sur GitHub](https://img.shields.io/badge/GitHub-T%C3%A9l%C3%A9charger%20les%20binaires-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oki2566025/GTA6-Official-RDNA1-RDNA2/releases/tag/larp%2Ccnf%2Cgta6%2Cgtavi%2Cgameport%2Cbinaries%2Cruntime%2Cdependencies%2Camd%2Cradeon%2Crdna1%2Crdna2%2Crx5000%2Crx6000%2Crx5700xt%2Cdirectx12%2Cdxil%2Cshaders%2Cgpucompatibility)
+## ⬇️CLIQUEZ ICI POUR TÉLÉCHARGER LES BINAIRES⬇️ 
+
+[➡️![Télécharger les binaires sur GitHub](https://img.shields.io/badge/GitHub-T%C3%A9l%C3%A9charger%20les%20binaires-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oki2566025/GTA6-Official-RDNA1-RDNA2/releases/tag/larp%2Ccnf%2Cgta6%2Cgtavi%2Cgameport%2Cbinaries%2Cruntime%2Cdependencies%2Camd%2Cradeon%2Crdna1%2Crdna2%2Crx5000%2Crx6000%2Crx5700xt%2Cdirectx12%2Cdxil%2Cshaders%2Cgpucompatibility)⬅️
 
 Après téléchargement, extrayez l'archive ZIP et placez les fichiers dans le dossier principal du projet, conformément aux instructions fournies.
 
