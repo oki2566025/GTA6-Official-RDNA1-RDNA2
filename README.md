@@ -133,4 +133,6 @@ Ce dépôt ne contient aucun fichier du jeu, aucune donnée propriétaire ni auc
 
 Ce projet est indépendant et n'est ni affilié à Rockstar Games ni approuvé par l'éditeur.
 
+## 👌 Autres dépôts liés à ce projet
+
 **Licence : GPL-3.0-or-later**.
