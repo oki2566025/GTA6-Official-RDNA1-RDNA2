@@ -1,4 +1,4 @@
-# GTA 6 – Official-Style Build | AMD RDNA 1 & RDNA 2
+# 🚀💎 GTA 6 – Official Recompilation Shader Build & AMD RDNA 1 & RDNA 2 🔥⚡🌌
 
 Version optimisée de **LARP-AMD** pour les cartes graphiques AMD RDNA 1 (RX 5000) et RDNA 2 (RX 6000).
 
